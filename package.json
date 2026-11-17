@@ -16,8 +16,8 @@
 	"type": "module",
 	"devDependencies": {
 		"@playwright/test": "^1.65.1",
-		"@types/chrome": "^0.2.7",
-		"@types/node": "^26.2.0",
+		"@types/chrome": "^0.3.7",
+		"@types/node": "^26.6.6",
 		"@types/w3c-web-hid": "^1.0.7",
 		"@vitest/coverage-v8": "^5.1.0",
 		"archiver": "^8.0.0",
@@ -28,6 +28,6 @@
 	},
 	"private": true,
 	"dependencies": {
-		"ws": "^8.21.3"
+		"ws": "^8.23.0"
 	}
 }
