@@ -10,6 +10,10 @@ export default defineConfig({
 			reportsDirectory: "coverage",
 			include: ["app/src/**/*.ts"],
 			exclude: ["app/src/lib/**"],
+			thresholds: {
+				statements: 30,
+				lines: 30,
+			},
 		},
 	},
 });
