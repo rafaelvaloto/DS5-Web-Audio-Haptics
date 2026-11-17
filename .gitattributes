@@ -8,6 +8,9 @@
 *.js linguist-language=JavaScript linguist-detectable=false linguist-vendored=false
 src/lib/GamepadCoreHost.js linguist-language=JavaScript linguist-detectable=false linguist-vendored=false
 
+# WebAssembly binaries
+*.wasm binary linguist-language=WebAssembly linguist-detectable=true
+
 # Exclude markup, tests UI and build artifacts from language statistics
 *.html linguist-detectable=false
 testes/** linguist-detectable=false
