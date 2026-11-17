@@ -1,6 +1,6 @@
-# 🔊 DS5 Web Audio Haptics Bluetooth
+# 🔊 Play any games your browser using DualSense or DualShock4
 
-Transform your browser into an immersive experience. This extension captures live game audio in the browser and streams it directly to your PlayStation DualSense controller via Bluetooth. Enjoy the sound through the controller's built-in speakers alongside high-fidelity synchronized tactile vibrations—no cables or custom dongles required!
+This tool also captures live game audio via Screen Share and streams it directly to your PlayStation DualSense controller via Bluetooth , delivering full audio playback through the controller's built-in speakers alongside high-fidelity haptics
 
 *[☕ Buy me a coffee or support the project!](https://github.com/sponsors/rafaelvaloto)*
 
@@ -28,7 +28,7 @@ The extension is designed to work perfectly with web games. Play on platforms wh
 
 ## 🧩 How to Install and Use
 
-* **Installation:** 👉 **[Open the install page](https://rafaelvaloto.github.io/DS5-Web-Audio-Haptics/)**
+* **Installation:** 👉 **[Open the install page](https://chromewebstore.google.com/detail/npadkgahblelfcdfcoddadobolkfbchp?utm_source=item-share-cb)**
 * **Supported Browsers:** Google Chrome, Microsoft Edge, Brave, Opera, Firefox, and others.
 
 **Step-by-Step Setup:**
@@ -42,6 +42,7 @@ The extension is designed to work perfectly with web games. Play on platforms wh
 
 ## ⭐ Credits
 
+* [Gamepad-Core | Dualsense Multiplatform](https://github.com/rafaelvaloto/dualsense-multiplatform) - Base library web assembly integration, by Rafael Valoto.
 * [SAxense](https://github.com/egormanga/SAxense) - Base for Bluetooth Audio Haptics.
 * [Awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) - Reference for **Bluetooth Audio (Headset/Speaker)** codec.
 
