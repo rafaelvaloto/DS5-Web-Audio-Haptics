@@ -6,14 +6,25 @@
 	"scripts": {
 		"build": "npm run build:app",
 		"build:app": "tsc -p app/tsconfig.json && npm run copy:assets",
-		"copy:assets": "node -e \"const fs=require('node:fs'); for (const dir of ['css','lib']) fs.cpSync('app/src/'+dir, 'app/dist/'+dir, { recursive: true });\""
+		"copy:assets": "node -e \"const fs=require('node:fs'); for (const dir of ['css','lib']) fs.cpSync('app/src/'+dir, 'app/dist/'+dir, { recursive: true });\"",
+		"package": "npm run build && node scripts/package-extension.mjs",
+		"test": "vitest run --coverage",
+		"test:unit": "vitest run",
+		"test:browser": "playwright test",
+		"test:ci": "npm run test && npm run build && npm run test:browser"
 	},
 	"type": "module",
 	"devDependencies": {
+		"@playwright/test": "^1.65.1",
 		"@types/chrome": "^0.2.7",
 		"@types/node": "^26.2.0",
 		"@types/w3c-web-hid": "^1.0.7",
-		"typescript": "^6.0.3"
+		"@vitest/coverage-v8": "^5.1.0",
+		"archiver": "^8.0.0",
+		"http-server": "^14.1.1",
+		"jsdom": "^31.0.1",
+		"typescript": "^6.0.3",
+		"vitest": "^5.1.0"
 	},
 	"private": true,
 	"dependencies": {

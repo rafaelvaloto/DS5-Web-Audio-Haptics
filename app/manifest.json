@@ -1,7 +1,7 @@
 ﻿{
 	"manifest_version": 3,
 	"name": "DS5 Web Audio Haptics Extension",
-	"version": "1.4",
+	"version": "1.5.1",
 	"permissions": ["sidePanel"],
 	"host_permissions": ["http://localhost/*", "http://127.0.0.1/*"],
 	"content_security_policy": {
@@ -18,7 +18,8 @@
 				"*://*.hwcdn.net/*",
 				"*://*.poki.com/*",
 				"*://*.poki-cdn.com/*",
-				"*://*.crazygames.com/*"
+				"*://*.crazygames.com/*",
+				"*://*.threejspunk.com/*"
 			],
 			"js": ["dist/gamepad-adapter.js"],
 			"run_at": "document_start",
@@ -33,7 +34,8 @@
 				"*://*.hwcdn.net/*",
 				"*://*.poki.com/*",
 				"*://*.poki-cdn.com/*",
-				"*://*.crazygames.com/*"
+				"*://*.crazygames.com/*",
+				"*://*.threejspunk.com/*"
 			],
 			"js": ["dist/gamepad-relay.js"],
 			"run_at": "document_start",
@@ -48,7 +50,8 @@
 				"*://*.hwcdn.net/*",
 				"*://*.poki.com/*",
 				"*://*.poki-cdn.com/*",
-				"*://*.crazygames.com/*"
+				"*://*.crazygames.com/*",
+				"*://*.threejspunk.com/*"
 			],
 			"js": ["dist/keyboard-adapter.js"],
 			"run_at": "document_start",
@@ -63,7 +66,8 @@
 				"*://*.hwcdn.net/*",
 				"*://*.poki.com/*",
 				"*://*.poki-cdn.com/*",
-				"*://*.crazygames.com/*"
+				"*://*.crazygames.com/*",
+				"*://*.threejspunk.com/*"
 			],
 			"js": ["dist/keyboard-relay.js"],
 			"run_at": "document_start",
