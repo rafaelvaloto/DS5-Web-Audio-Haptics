@@ -19,7 +19,7 @@
 		"@types/chrome": "^0.3.7",
 		"@types/node": "^26.6.6",
 		"@types/w3c-web-hid": "^1.0.7",
-		"@vitest/coverage-v8": "^5.1.0",
+		"@vitest/coverage-v8": "^5.1.1",
 		"archiver": "^8.0.0",
 		"http-server": "^14.1.1",
 		"jsdom": "^31.0.1",
